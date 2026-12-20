@@ -1,0 +1,37 @@
+{
+  "oeis_sequence": "A217005",
+  "definition": "a(j) = W(j + 2; 2^j, 3, 3), the mixed van der Waerden number with j singleton (2-AP-free) colors and two 3-AP-free colors",
+  "author": "Rodrigue ROLAND",
+  "orcid": "0009-0007-1319-7083",
+  "date_utc": "2026-12-20",
+  "known_terms_0_to_33_ochocki_2026": [
+    9, 14, 17, 20, 21, 24, 25, 28, 31, 33,
+    35, 37, 39, 42, 44, 46, 48, 50, 51, 52,
+    54, 57, 58, 59, 62, 63, 64, 65, 69, 70,
+    71, 73, 74, 75
+  ],
+  "new_exact_term": {
+    "index_j": 34,
+    "parameters": "W(36; 2^34, 3, 3)",
+    "exact_value": 77,
+    "lower_bound_proof": {
+      "length_N": 76,
+      "singleton_colors_used": 34,
+      "coloring": "2211221010020220011220101100012200010100000022000021221000110102202201102011",
+      "verified_by": [
+        "verify_a217005_a34.py (Python independent check)",
+        "VdW_A217005_a34_ge_77.lean (Lean 4.36.0 decide +kernel)"
+      ]
+    },
+    "upper_bound_proof": {
+      "length_N": 77,
+      "result": "UNSAT",
+      "hardware": "NVIDIA GeForce RTX 3090 (sm_86, 82 SMs)",
+      "method": "Exact 128-bit register-bitboard multi-wave exhaustive search with 0 leaves omitted",
+      "total_nodes": 66816754887523,
+      "effective_depth_bits": 45.925,
+      "wall_clock_seconds": 44694.538,
+      "throughput_mnodes_per_sec": 1495.0
+    }
+  }
+}
